@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact | BaldwinCore</title>
+  <meta name="description" content="Start a project with BaldwinCore.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="images/favicon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="nav">
+    <div class="wrap"><a class="brand" href="index.html"><img src="images/logo.png"
+          alt="BaldwinCore logo">Baldwin<span>Core</span></a><button class="menu-btn" aria-label="Menu"
+        aria-expanded="false">☰</button>
+      <nav class="links"><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a
+          class=active>Contact</a><a class="btn btn-gold" href="contact.html">Get Started</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <div class="contact">
+        <aside class="glass cinfo" style="transform:none"><img src="images/logo.png" alt="BaldwinCore logo">
+          <h2>Let's talk about your project</h2>
+          <p>Share a few details and we'll review your enquiry and get back to you.</p>
+          <ul>
+            <li><small>EMAIL</small>hello@baldwincore.com</li>
+            <li><small>RESPONSE</small>Enquiries are reviewed in the order received</li>
+          </ul>
+        </aside>
+        <form id="enquiry" class="glass formbox" novalidate enctype="multipart/form-data" style="transform:none">
+          <div class="steps">
+            <div class="on">Personal</div>
+            <div>Project</div>
+            <div>Details</div>
+            <div>Review</div>
+          </div>
+          <div class="stage show">
+            <h3>Personal information</h3>
+            <div class="f"><label>Full name <i>*</i></label><input type="text" name="name" id="name" required
+                placeholder="Your full name">
+              <div class="err"></div>
+            </div>
+            <div class="two">
+              <div class="f"><label>Email address <i>*</i></label><input type="email" name="email" id="email" required
+                  placeholder="you@example.com">
+                <div class="err"></div>
+              </div>
+              <div class="f"><label>Phone number <i>*</i></label><input type="tel" name="phone" id="phone" required
+                  placeholder="+234…">
+                <div class="err"></div>
+              </div>
+            </div>
+            <div class="f"><label>Preferred mode of contact <i>*</i></label><select name="contact" id="contact"
+                required>
+                <option value="">Select…</option>
+                <option value="Email">Email</option>
+                <option value="Phone call">Phone call</option>
+                <option value="WhatsApp">WhatsApp</option>
+              </select>
+              <div class="err"></div>
+            </div>
+          </div>
+          <div class="stage">
+            <h3>Project information</h3>
+            <div class="two">
+              <div class="f"><label>Website type <i>*</i></label><select name="type" id="websiteType" required>
+                  <option value="">Select…</option>
+                  <option value="Business Website">Business Website</option>
+                  <option value="Landing Page">Landing Page</option>
+                  <option value="Website Redesign">Website Redesign</option>
+                </select>
+                <div class="err"></div>
+              </div>
+              <div class="f"><label>New website or redesign <i>*</i></label><select name="kind" id="kind" required>
+                  <option value="">Select…</option>
+                  <option value="New website">New website</option>
+                  <option value="Redesign of an existing website">Redesign of an existing website</option>
+                </select>
+                <div class="err"></div>
+              </div>
+            </div>
+            <div class="f"><label>Project title <i>*</i></label><input type="text" name="title" id="title" required
+                placeholder="e.g. Company website">
+              <div class="err"></div>
+            </div>
+            <div class="f"><label>Project description <i>*</i></label><textarea name="description" id="description"
+                rows="5" required placeholder="Tell us about your business, goals and what you need."></textarea>
+              <div class="err"></div>
+            </div>
+          </div>
+          <div class="stage">
+            <h3>Project details</h3>
+            <div class="f"><label>Upload resources and materials</label><input type="file" name="files" id="files"
+                multiple accept=".jpg,.jpeg,.png,.gif,.webp,.pdf,.doc,.docx,.txt,.zip"><small>Images, PDFs, documents or
+                ZIP files. Max 10 MB each.</small>
+              <div class="err"></div>
+            </div>
+            <div class="f"><label>Reference websites (optional)</label><textarea name="refs" id="refs" rows="3"
+                placeholder="Links to sites you like"></textarea></div>
+            <div class="f"><label>Preferred completion and delivery date <i>*</i></label><input type="date" name="date"
+                id="date" required placeholder="">
+              <div class="err"></div>
+            </div>
+          </div>
+          <div class="stage">
+            <h3>Review and submit</h3>
+            <div class="review-list" id="summary"></div><label class="chk"><input type="checkbox" name="terms"
+                id="terms"><span>I accept the <a href="terms.html" target="_blank">Terms &amp;
+                  Conditions</a>.</span></label><label class="chk"><input type="checkbox" name="privacy"
+                id="privacy"><span>I have read and acknowledge the <a href="privacy.html" target="_blank">Privacy
+                  Policy</a>.</span></label>
+          </div>
+          <div class="nav-btns"><button type="button" id="back" class="btn btn-ghost">Back</button><button type="button"
+              id="next" class="btn btn-gold">Next</button><button type="submit" id="submit" class="btn btn-gold"
+              style="display:none">Submit enquiry</button></div>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer>
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <a class="brand" href="index.html"><img src="BaldwinCore_Logo_Pack/04_Stacked_Logo.png" alt=""></a>
+        <p>Building websites that sell for ambitious brands.</p>
+      </div>
+<div>
+  <h5>Quick Links</h5>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    </li><li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+<div>
+  <h5>Services</h5>
+  <ul class="ul">
+    <li>Business Websites</li>
+    <li>Landing Pages</li>
+    <li>Website Redesign</li>
+  </ul>
+</div>
+<div>
+  <h5>Legal &amp; Socials</h5>
+  <ul>
+    <li><a href="terms.html">Terms &amp; Conditions</a></li>
+    <li><a href="privacy.html">Privacy Policy</a></li>
+    <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+  </ul>
+</div>
+</div>
+<div class="copy">© 2026 BaldwinCore. All Rights Reserved.</div>
+</div>
+</footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Thank You | BaldwinCore</title>
+  <meta name="description" content="Enquiry received.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="images/favicon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="nav">
+    <div class="wrap"><a class="brand" href="index.html"><img src="BaldwinCore_Logo_Pack/03_Horizontal_Logo.png"
+          alt="BaldwinCore logo"></a><button class="menu-btn" aria-label="Menu"
+        aria-expanded="false">☰</button>
+      <nav class="links"><a href="index.html">Home</a><a href="services.html">Services</a><a
+          href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="contact.html">Contact</a><a
+          class="btn btn-gold" href="contact.html">Get Started</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap thanks">
+      <div class="tick"><svg viewBox="0 0 24 24">
+          <path d="M5 12.5l4.5 4.5L19 7.5" />
+        </svg></div>
+      <h1>Thank You for Reaching Out!</h1>
+      <p>We truly appreciate you taking the time to tell us about your project.</p>
+      <p>Your project enquiry has been received. <p id="countdown">Redirecting to WhatsApp in 3...</p></p>
+      <a class="btn btn-gold" href="index.html">Return Home</a>
+    </div>
+  </main>
+  <footer>
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <a class="brand" href="index.html"><img src="BaldwinCore_Logo_Pack/04_Stacked_Logo.png" alt=""></a>
+        <p>Building websites that sell for ambitious brands.</p>
+      </div>
+<div>
+  <h5>Quick Links</h5>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    </li><li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+<div>
+  <h5>Services</h5>
+  <ul class="ul">
+    <li>Business Websites</li>
+    <li>Landing Pages</li>
+    <li>Website Redesign</li>
+  </ul>
+</div>
+<div>
+  <h5>Legal &amp; Socials</h5>
+  <ul>
+    <li><a href="terms.html">Terms &amp; Conditions</a></li>
+    <li><a href="privacy.html">Privacy Policy</a></li>
+    <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+  </ul>
+</div>
+</div>
+<div class="copy">© 2026 BaldwinCore. All Rights Reserved.</div>
+</div>
+</footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+  <script>
+let countdown = 3;
+
+const countdownText = document.getElementById("countdown");
+const whatsappURL = sessionStorage.getItem("whatsappURL");
+
+if (!whatsappURL) {
+countdownText.textContent = "WhatsApp link could not be found.";
+} else {
+countdownText.textContent = "Redirecting to WhatsApp in " + countdown + "...";
+
+const timer = setInterval(function() {
+countdown--;
+
+if (countdown > 0) {
+countdownText.textContent = "Redirecting to WhatsApp in " + countdown + "...";
+} else {
+clearInterval(timer);
+sessionStorage.removeItem("whatsappURL");
+window.location.href = whatsappURL;
+}
+}, 1000);
+}
+</script>
+</body>
+ 
+</html>
